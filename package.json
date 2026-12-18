@@ -11,7 +11,7 @@
     "build:websocket": "tsc -p apps/websocket/tsconfig.json",
     "start:api": "node dist/api/apps/api/src/main.js",
     "start:websocket": "node dist/websocket/apps/websocket/src/main.js",
-    "test": "npm run build && node --test tests/integration.test.cjs"
+    "test": "npm run build && node --test tests/*.test.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^12.7.2",

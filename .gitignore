@@ -1,5 +1,7 @@
 node_modules/
 dist/
 .env
+release.env
+deploy.env
 *.log
 .DS_Store
